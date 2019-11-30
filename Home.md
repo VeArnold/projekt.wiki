@@ -3,7 +3,7 @@
 ## Projekt
 **_UT Gaming_** on veebikeskkond, mis töötab eesmärgiga edendada koostööd Tartu Ülikooli üliõpilaste vahel. Veebilehel on võimalik leida endale sobivad mängukaaslased erinevate arvutimängude koos mängimiseks. Lisaks on võimalik ka leida huvilisi, kellega koos näiteks mõnda lauamängu mängida. Keskkonnas on võimalik vastavalt täpsematele soovidele oma otsingut laiendada või kitsendada. Kasutajatel on võimalik ka teha omapoolseid soovitusi, mis mängudesse nad sooviksid veel lisaks lehe kaudu kaaslaseid leida. 
 ## Meeskond
-Veebilehe valmimisse ja arendusse on omapoolse toe ja pühendumuse panustanud:
+Veebilehe valmimist on oma mõtete, oskuste ning ajaga toetanud:
 * Mark Alexander Helme
 * Tanel Orumaa
 * Arnold Veltmann
