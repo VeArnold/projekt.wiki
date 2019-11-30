@@ -7,3 +7,7 @@ Veebilehe valmimist on oma mõtete, oskuste ning ajaga toetanud:
 * Mark Alexander Helme
 * Tanel Orumaa
 * Arnold Veltmann
+## Meile abiks
+* jquery
+* fontawesome
+* photoshop
