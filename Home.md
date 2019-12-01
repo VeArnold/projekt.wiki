@@ -5,7 +5,7 @@
 
 ## Meeskond
 Veebilehe valmimist on oma mõtete, oskuste ning ajaga toetanud:
-* Mark Alexander Helme - põhiline HTML ja enamus CSSi
+* Mark Alexander Helme - põhiline HTML ja CSS
 * Tanel Orumaa - HTML, CSS, enamus JSi
 * Arnold Veltmann - HTML, CSS, kõik graafika, suures osas veebilehe disaini väljamõtlemine
 
