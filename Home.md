@@ -1,7 +1,13 @@
 ![UT Gaming](https://raw.githubusercontent.com/VeArnold/projekt/master/img/ut_g.png)
 
 ## Projekt
-**_UT Gaming_** on veebikeskkond, mis töötab eesmärgiga edendada koostööd Tartu Ülikooli üliõpilaste vahel. Veebilehel on võimalik leida endale sobivad mängukaaslased erinevate arvutimängude koos mängimiseks. Lisaks on võimalik ka leida huvilisi, kellega koos näiteks mõnda lauamängu mängida. Keskkonnas on võimalik vastavalt täpsematele soovidele oma otsingut laiendada või kitsendada. Kasutajatel on võimalik ka teha omapoolseid soovitusi, mis mängudesse nad sooviksid veel lisaks lehe kaudu kaaslaseid leida. 
+Paljud meist veedavad osa oma vabast ajast arvuti- või lauamänge mängides. Ülikoolis on meil palju uusi tuttavaid, kui pole viisi, kuidas leida sõpru, et just Sinu lemmikut mängu mängida. 
+**_UT Gaming_** on veebikeskkond, mis töötab eesmärgiga edendada koostööd ja sõprussuhteid Tartu Ülikooli üliõpilaste vahel. Veebilehel on võimalik leida endale sobivad mängukaaslased erinevate arvutimängude või lauamängude koos mängimiseks.
+Keskkond on jagatud mitmeks vaheleheks:
+**Pealeht **- "welcome mat" veebilehele, kus on tervitus ning väike uudistevoog "gaming"-uudistega.
+**Grupid **- lehe funktsionaalne osa, siin lehel näed juba lisatud gruppe, saad lisada ka enda oma (tekib nimekirja pärast **refreshi**, kuid kuna reaalset backendi pole, siis kasutajaks on "Kasutaja ja info on kasutaja enda localstorage's ainult) ning filtreerida olemasolevaid gruppe, et näha vaid neid, mis sulle huvi pakuvad.
+**Soovita mänge** - ei leidnud oma mängu? See vorm on selleks, et soovitada veebilehe tegijatele, et just sinu mäng peaks ka nimekirjas olema.
+**KKK **- korduma kippuvad küsimused
 
 ## Meeskond
 Veebilehe valmimist on oma mõtete, oskuste ning ajaga toetanud:
