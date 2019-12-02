@@ -13,6 +13,10 @@ Keskkond on jagatud mitmeks vaheleheks:
 
 **KKK**- korduma kippuvad küsimused
 
+Lehekülg on üleval ka TÜ koduvõrgus aadressil: http://kodu.ut.ee/~markah/index.html
+
+Kui soovida jooksutada lehekülge lokaalselt, siis selleks, et CORS lubaks lokaalseid faile kasutada, peab lehekülg töötama lokaalse serverina. Selleks saab projekti kaustas kasutada näiteks käsurea käsku "python -m http.server" (eeldusel, et arvutisse on installeeritud python) ning seejärel brauserist navigeerida aadressile localhost:8000.
+
 ## Meeskond
 Veebilehe valmimist on oma mõtete, oskuste ning ajaga toetanud:
 * Mark Alexander Helme - põhiline HTML ja CSS
